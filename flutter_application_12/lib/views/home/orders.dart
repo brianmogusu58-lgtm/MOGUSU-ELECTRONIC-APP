@@ -260,7 +260,7 @@ class _OrderItemTile extends StatelessWidget {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(6),
               child: Image.asset(
-                item['image'] ?? 'assets/electronics.png',
+                item['image'] ?? 'assets/headphones.png',
                 fit: BoxFit.cover,
                 errorBuilder: (context, error, stackTrace) {
                   return Container(

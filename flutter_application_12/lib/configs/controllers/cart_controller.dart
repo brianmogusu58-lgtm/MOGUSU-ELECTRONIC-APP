@@ -60,8 +60,9 @@ class CartController extends GetxController {
             price: double.parse(productData['price'].toString()),
             image: productData['image'],
             category: productData['category'],
-            rating: double.parse(productData['rating'].toString()),
-            reviewCount: int.parse(productData['reviewCount'].toString()),
+            rating: double.tryParse(productData['rating'].toString()) ?? 0.0,
+            reviewCount:
+                int.tryParse(productData['reviewCount']?.toString() ?? '') ?? 0,
           );
           cartItems.add(CartItem(product: product, quantity: item['quantity']));
         }
